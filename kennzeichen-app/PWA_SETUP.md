@@ -42,21 +42,14 @@ Then rename the generated files to match the required names above.
 1. Build the production version: `npm run build`
 2. Serve the `dist` folder with a static server
 3. Open in a mobile browser or Chrome DevTools Application tab
-4. Check that the manifest loads and service worker registers
+4. Check that the manifest loads
 5. Try the "Install" prompt on supported browsers
 
 ## Production deployment
 
 Hosted at **https://plates.dryl.io** via the dryl fleet (`npm run deploy:dryl` from the kennzeichen repo root). Base href is `/` on the plates hostname — do not use a GitHub Pages `/kennzeichen/` base href.
 
-## Service Worker
+## Offline / service worker
 
-The service worker (`sw.js`) is configured to:
-
-- Cache static assets on install
-- Serve cached content when offline
-- Update the cache with new content when online
-- Clean up old caches on activation
-
-The app will work offline after the first visit!
+There is no committed `sw.js` (fleet source policy forbids hand-authored `.js`). Install via manifest still works; offline caching is not enabled until a generated worker ships from the build pipeline.
 

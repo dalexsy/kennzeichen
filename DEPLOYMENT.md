@@ -6,16 +6,17 @@ Production hosting is the dryl fleet on the Pi — **not** GitHub Pages.
 |---|---|
 | **Live URL** | https://plates.dryl.io |
 | **Site id** | `plates` |
-| **Deploy** | `npm run deploy:dryl` from repo root (requires Directory `:3905` + `PI_SSH_PASS` in `directory/data/local.env`) |
+| **Deploy** | `npm run deploy:dryl` from `kennzeichen-app` with `DRYL_AUTHORIZED_DEPLOY=1` (`PI_SSH_PASS` or deploy key in `directory/data/local.env`) |
 
 ## Ship
 
 ```bash
-# from dryl-repos/kennzeichen (clean main, pushed)
+# from Repos/kennzeichen/kennzeichen-app (clean main, pushed)
+$env:DRYL_AUTHORIZED_DEPLOY=1
 npm run deploy:dryl
 ```
 
-That runs `directory/scripts/run-full-deploy.mjs plates` (build → verify:dist → Pi upload → console/visual verify).
+That runs `python ../../directory/scripts/pi-deploy-dryl-site.py plates` (build via `fleet-ng-build-gate`, Pi upload, then `fleetctl ship-verify plates` on production).
 
 Do **not** use Surge, Firebase Hosting, or GitHub Pages for this app.
 
