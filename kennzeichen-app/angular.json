@@ -32,12 +32,12 @@
                 "input": "public"
               },
               {
-                "glob": "manifest.json",
-                "input": "public",
+                "glob": "dryl-user-data.js",
+                "input": "../public",
                 "output": "/"
               },
               {
-                "glob": "sw.js",
+                "glob": "manifest.json",
                 "input": "public",
                 "output": "/"
               }
@@ -118,6 +118,11 @@
               {
                 "glob": "**/*",
                 "input": "public"
+              },
+              {
+                "glob": "dryl-user-data.js",
+                "input": "../public",
+                "output": "/"
               }
             ],
             "styles": [
