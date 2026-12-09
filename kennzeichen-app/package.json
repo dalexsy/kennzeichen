@@ -11,11 +11,11 @@
     "deploy:pi": "node -e \"process.exit(1)\"",
     "deploy:dryl": "python ..\\..\\directory\\scripts\\pi-deploy-dryl-site.py plates",
     "deploy:staging": "node -e \"process.exit(1)\"",
-    "verify:staging": "go run -C ../../directory/tools/fleetctl . ship-verify plates --directory ../../directory --repos-root ../..",
+    "verify:staging": "go run -C ../../directory/tools/fleetctl . ship-verify plates --directory ../.. --repos-root ../../..",
     "verify:dist": "npm run build",
     "verify:console": "npm run verify:visual",
     "verify:dist:local": "npm run build",
-    "verify:visual": "go run -C ../../directory/tools/fleetctl . ship-verify plates --directory ../../directory --repos-root ../.."
+    "verify:visual": "go run -C ../../directory/tools/fleetctl . ship-verify plates --directory ../.. --repos-root ../../.."
   },
   "prettier": {
     "printWidth": 100,
