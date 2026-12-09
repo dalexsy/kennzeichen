@@ -17,17 +17,17 @@
   "packageManager": "npm@11.17.0",
   "private": true,
   "scripts": {
-    "build": "cd kennzeichen-app \u0026\u0026 npm run build",
+    "build": "cd kennzeichen-app && npm run build",
     "lint:lines": "go run ../directory/tools/fleet-max-lines/main.go ../directory/tools/fleet-max-lines/scan.go ../directory/tools/fleet-max-lines/root.go ../directory/tools/fleet-max-lines/android_artifact.go .",
     "lint:ui": "go run -C ../directory/tools/fleet-ui-lint .",
-    "postinstall": "cd kennzeichen-app \u0026\u0026 npm install",
+    "postinstall": "cd kennzeichen-app && npm install",
     "prebuild": "npm run lint:ui",
     "prestart": "npm run lint:ui",
-    "start": "cd kennzeichen-app \u0026\u0026 npm start",
-    "test": "cd kennzeichen-app \u0026\u0026 npm test",
-    "verify:console": "cd kennzeichen-app \u0026\u0026 npm run verify:console",
-    "verify:dist": "cd kennzeichen-app \u0026\u0026 npm run verify:dist",
-    "verify:visual": "cd kennzeichen-app \u0026\u0026 npm run verify:visual"
+    "start": "cd kennzeichen-app && npm start",
+    "test": "cd kennzeichen-app && npm test",
+    "verify:console": "cd kennzeichen-app && npm run verify:console",
+    "verify:dist": "cd kennzeichen-app && npm run verify:dist",
+    "verify:visual": "cd kennzeichen-app && npm run verify:visual"
   },
   "version": "1.0.0"
 }
