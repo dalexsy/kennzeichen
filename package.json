@@ -18,7 +18,7 @@
   "private": true,
   "scripts": {
     "build": "cd kennzeichen-app \u0026\u0026 npm run build",
-    "lint:lines": "go run -C ../directory/tools/fleet-max-lines . .",
+    "lint:lines": "go run ../directory/tools/fleet-max-lines/main.go ../directory/tools/fleet-max-lines/scan.go ../directory/tools/fleet-max-lines/root.go ../directory/tools/fleet-max-lines/android_artifact.go .",
     "lint:ui": "go run -C ../directory/tools/fleet-ui-lint .",
     "postinstall": "cd kennzeichen-app \u0026\u0026 npm install",
     "prebuild": "npm run lint:ui",
